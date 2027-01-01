@@ -892,6 +892,10 @@
           "base_denom": "ibc/0471F1C4E7AFD3F07702BEF6DC365268D64570F7C1FDC98EA6098DD6DE59817B"
         },
         {
+          "chain_name": "tatcoin",
+          "base_denom": "ibc/0471F1C4E7AFD3F07702BEF6DC365268D64570F7C1FDC98EA6098DD6DE59817B"
+        },
+        {
           "chain_name": "teritori",
           "base_denom": "ibc/ED07A3391A112B175915CD8FAF43A2DA8E4790EDE12566649D0C2F97716B8518"
         },
@@ -1230,25 +1234,6 @@
       }
     },
     {
-      "coingecko_id": "bostrom",
-      "name": "Bostrom",
-      "symbol": "BOOT",
-      "assets": [
-        {
-          "chain_name": "bostrom",
-          "base_denom": "boot"
-        },
-        {
-          "chain_name": "osmosis",
-          "base_denom": "ibc/FE2CD1E6828EC0FAB8AF39BAC45BC25B965BA67CCBC50C13A14BD610B0D1E2C4"
-        }
-      ],
-      "origin_asset": {
-        "chain_name": "bostrom",
-        "base_denom": "boot"
-      }
-    },
-    {
       "coingecko_id": "canto",
       "name": "CANTO",
       "symbol": "CANTO",
@@ -1455,29 +1440,6 @@
       "origin_asset": {
         "chain_name": "evmos",
         "base_denom": "aevmos"
-      }
-    },
-    {
-      "coingecko_id": "iris-network",
-      "name": "IRISnet",
-      "symbol": "IRIS",
-      "assets": [
-        {
-          "chain_name": "carbon",
-          "base_denom": "ibc/4E06CF24FEBFB3F5AF645377DCC0B70AA6183BAF6B918B8B6243FCDEB7D38118"
-        },
-        {
-          "chain_name": "irisnet",
-          "base_denom": "uiris"
-        },
-        {
-          "chain_name": "osmosis",
-          "base_denom": "ibc/7C4D60AA95E5A7558B0A364860979CA34B7FF8AAF255B87AF9E879374470CEC0"
-        }
-      ],
-      "origin_asset": {
-        "chain_name": "irisnet",
-        "base_denom": "uiris"
       }
     },
     {
@@ -2214,6 +2176,25 @@
       }
     },
     {
+      "coingecko_id": "iris-network",
+      "name": "IRISnet",
+      "symbol": "IRIS",
+      "assets": [
+        {
+          "chain_name": "irisnet",
+          "base_denom": "uiris"
+        },
+        {
+          "chain_name": "irisnet1",
+          "base_denom": "uiris"
+        }
+      ],
+      "origin_asset": {
+        "chain_name": "irisnet",
+        "base_denom": "uiris"
+      }
+    },
+    {
       "coingecko_id": "juno-network",
       "name": "JUNO",
       "symbol": "JUNO",
@@ -2487,29 +2468,6 @@
       }
     },
     {
-      "coingecko_id": "neutron-3",
-      "name": "Neutron",
-      "symbol": "NTRN",
-      "assets": [
-        {
-          "chain_name": "neutron",
-          "base_denom": "untrn"
-        },
-        {
-          "chain_name": "nolus",
-          "base_denom": "ibc/3D6BC6E049CAEB905AC97031A42800588C58FB471EBDC7A3530FFCD0C3DC9E09"
-        },
-        {
-          "chain_name": "osmosis",
-          "base_denom": "ibc/126DA09104B71B164883842B769C0E9EC1486C0887D27A9999E395C2C8FB5682"
-        }
-      ],
-      "origin_asset": {
-        "chain_name": "neutron",
-        "base_denom": "untrn"
-      }
-    },
-    {
       "coingecko_id": "nolus",
       "name": "Nolus",
       "symbol": "NLS",
@@ -2637,21 +2595,6 @@
       "origin_asset": {
         "chain_name": "oraichain",
         "base_denom": "orai"
-      }
-    },
-    {
-      "coingecko_id": "airight",
-      "name": "aiRight",
-      "symbol": "AIRI",
-      "assets": [
-        {
-          "chain_name": "oraichain",
-          "base_denom": "cw20:orai10ldgzued6zjp0mkqwsv2mux3ml50l97c74x8sg"
-        }
-      ],
-      "origin_asset": {
-        "chain_name": "oraichain",
-        "base_denom": "cw20:orai10ldgzued6zjp0mkqwsv2mux3ml50l97c74x8sg"
       }
     },
     {
